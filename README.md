@@ -127,6 +127,4 @@ All experiences are verifiable via **FameTech NYC references**.
 
 ---
 
-## License
-
-MIT
+![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)

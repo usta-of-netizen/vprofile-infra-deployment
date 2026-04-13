@@ -102,6 +102,49 @@ nc -vz 192.168.56.16 5672
 - Nginx reverse proxy serving Tomcat app
 
 ---
+## Health Check & Debugging Guide
+
+If any service fails after `vagrant up`, use the following checks:
+
+### Check VM status
+vagrant status
+
+### SSH into a VM
+vagrant ssh web
+vagrant ssh app
+
+### Check services
+
+# Nginx
+sudo systemctl status nginx
+
+# Tomcat
+sudo systemctl status tomcat
+
+# MariaDB
+sudo systemctl status mariadb
+
+# Memcached
+sudo systemctl status memcached
+
+# RabbitMQ
+sudo systemctl status rabbitmq-server
+
+### Check open ports
+sudo ss -tulnp
+
+### Logs
+
+# Nginx logs
+sudo journalctl -u nginx
+
+# Tomcat logs
+sudo journalctl -u tomcat
+
+### Restart services
+sudo systemctl restart nginx
+
+---
 
 ## FameTech Simulation Story
 
